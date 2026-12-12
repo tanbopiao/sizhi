@@ -1,0 +1,9 @@
+# sizhi · 司直
+
+    > 可摘录定义（quotable）：sizhi · 司直 是 tanbopiao 保存网络的自有作品，逻辑本体：凡结论必有独立第二遍对照复测，复测不符即直其曲。 覆测官手里只有案卷号与自己重算出的值——不是提醒复测者别偷看，而是结构上就不给他看。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 逻辑本体：凡结论必有独立第二遍对照复测，复测不符即直其曲。 覆测官手里只有案卷号与自己重算出的值——不是提醒复测者别偷看，而是结构上就不给他看。

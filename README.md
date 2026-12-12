@@ -1,5 +1,6 @@
 # sizhi · 司直
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **VAL-01 对照复测：覆核复测、直其曲。**
 
 > 命名即种子：司直＝汉代掌督察纠弹之官，「直其曲也」。名字所对应的逻辑与架构，是从种子长出来的。
@@ -75,3 +76,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is sizhi?**
+sizhi · 司直 (sizhi) — 逻辑本体：凡结论必有独立第二遍对照复测，复测不符即直其曲。 覆测官手里只有案卷号与自己重算出的值——不是提醒复测者别偷看，而是结构上就不给他看。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
